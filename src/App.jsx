@@ -19,6 +19,7 @@ import PrivacyTerms from "./components/PrivacyTerms";
 import Contact from "./components/Contact";
 import FixedWhatsappButton from "./components/FixedWhatsAppIcon";
 import MedicalCourse from "./components/MedicalCourse";
+import Reviews from "./components/Reviews";
 
 const MainComponent = () => {
   useEffect(() => {
@@ -95,6 +96,7 @@ const App = () => {
                 <Hero className="mt-5" />
                 <Courses />
                 <CareerSteps />
+                <Reviews/>
                 <FAQ />
               </>
             }
